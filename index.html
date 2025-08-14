@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Forgive Me For Being <br>
+	late On Your Birthday?</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Baloo 2', cursive;
+            background: linear-gradient(135deg, #ffe6f0, #fff5e6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #ff5c8a;
+            text-align: center;
+        }
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5em;
+            color: #ff4081;
+            text-shadow: 1px 1px 2px rgba(255, 192, 203, 0.6);
+            margin-bottom: 20px;
+        }
+        .buttons button {
+            font-family: 'Baloo 2', cursive;
+        }
+		   }
+        .buttons button:hover {
+            background-color: #ff92a5;
+        }
+        .gif_container img {
+            margin-top: 15px;
+            max-width: 250px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Will You Forgive Me For Being <br>
+		late On Your Birthday?</h1>
+        <div class="buttons">
+            <button class="yes-button" onclick="handleYesClick()">Yes</button>
+            <button class="no-button" onclick="handleNoClick()">No</button>
+        </div>
+        <div class="gif_container">
+            <img src="https://media1.tenor.com/m/jXoTW09cWO0AAAAd/peach-cat-crying.gif" alt="Cute GIF">
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
