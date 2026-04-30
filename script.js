@@ -55,11 +55,11 @@
 */
 const messages = [
     "Nawrrrr whyyy?",
-    "Really sure??",
-    "I'm sorry if I make you wait for my wish",
-    "Pookie please...",
-    "I never forgot your birthdayy ever..",
-	"I'll be the first to wish your birthday next year!", 
+    "Hwaaaaaaaaaaaaaaaaaa sayanggggggggg plesaeeee",
+    "Soryy laa baby lambat huhuk.",
+    "Sayang please...",
+	"I wont make you wait again ever..", 
+	"Saya akan cepat2 datang kat awak!", 
     "If you say no, I will be really sad...",
     "I will be very very very sad...",
     "Ok fine, I will stop asking...",
